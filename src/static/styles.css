@@ -164,6 +164,30 @@ button:hover {
   background-color: #3949ab;
 }
 
+.secondary {
+  background-color: #5f6368;
+}
+
+.secondary:hover {
+  background-color: #44474b;
+}
+
+button:disabled {
+  cursor: wait;
+  opacity: 0.65;
+}
+
+.auth-actions {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 10px;
+}
+
+.permission-note {
+  margin-top: 15px;
+  color: #555;
+}
+
 .message {
   margin-top: 20px;
   padding: 10px;
@@ -190,6 +214,10 @@ button:hover {
 
 .hidden {
   display: none;
+}
+
+[hidden] {
+  display: none !important;
 }
 
 footer {
