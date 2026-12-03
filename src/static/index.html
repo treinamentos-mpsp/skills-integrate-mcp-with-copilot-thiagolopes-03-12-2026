@@ -13,6 +13,30 @@
     </header>
 
     <main>
+      <section id="account-container">
+        <h3>Account</h3>
+        <form id="auth-form">
+          <div class="form-group">
+            <label for="auth-email">Email:</label>
+            <input type="email" id="auth-email" required autocomplete="username" />
+          </div>
+          <div class="form-group">
+            <label for="auth-password">Password:</label>
+            <input type="password" id="auth-password" required minlength="8" autocomplete="current-password" />
+          </div>
+          <div class="auth-actions">
+            <button type="submit" id="login-button">Log In</button>
+            <button type="button" id="register-button" class="secondary">Create Student Account</button>
+          </div>
+        </form>
+        <div id="auth-session" class="hidden">
+          <p id="auth-user"></p>
+          <button type="button" id="logout-button" class="secondary">Log Out</button>
+        </div>
+        <p id="permission-note" class="permission-note" aria-live="polite">Sign in to manage activity registrations.</p>
+        <div id="auth-message" class="message hidden" role="status" aria-live="polite"></div>
+      </section>
+
       <section id="activities-container">
         <h3>Available Activities</h3>
         <div id="activities-list">
@@ -21,8 +45,8 @@
         </div>
       </section>
 
-      <section id="signup-container">
-        <h3>Sign Up for an Activity</h3>
+      <section id="signup-container" hidden>
+        <h3>Manage Activity Registrations</h3>
         <form id="signup-form">
           <div class="form-group">
             <label for="email">Student Email:</label>
@@ -35,9 +59,9 @@
               <!-- Activity options will be loaded here -->
             </select>
           </div>
-          <button type="submit">Sign Up</button>
+          <button type="submit">Register Student</button>
         </form>
-        <div id="message" class="hidden"></div>
+        <div id="message" class="message hidden" role="status" aria-live="polite"></div>
       </section>
     </main>
 
